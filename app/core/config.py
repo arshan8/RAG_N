@@ -16,7 +16,7 @@ class Settings(BaseSettings):
     EMBEDDING_MODEL: str = "all-MiniLM-L6-v2"
     EMBEDDING_DIM: int = 384
     MODEL_CHAT: str = "gpt-4o-mini"
-
+    # Force utf-8 encoding to prevent Windows from corrupting keys with special characters
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8")
 
 
